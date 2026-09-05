@@ -1,0 +1,12 @@
+[package]
+name = "bda-helper"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "BetterDisplayAffinity 注入辅助 DLL：在目标进程内调用 SetWindowDisplayAffinity"
+
+[lib]
+crate-type = ["cdylib"]
+path = "src/lib.rs"
+
+# 构建配置统一由 workspace 根 Cargo.toml 的 [profile.release] 管理
