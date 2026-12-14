@@ -60,3 +60,9 @@ cargo build --release
 ## License
 
 [MIT](LICENSE)
+
+## 构建与验证
+
+在 Windows 上安装 Rust MSVC 工具链和 Visual Studio C++ 构建工具，在仓库根目录运行 `cargo build --workspace --release --locked`。主程序和辅助程序由同一工作区构建。
+
+建议先选一个没有个人信息的测试窗口，在实际使用的会议或录屏软件里检查预览，再取消设置并复查。捕获结果受 Windows 版本和采集方式影响，分享前请确认画面。
